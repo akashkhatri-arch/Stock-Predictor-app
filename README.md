@@ -1,4 +1,4 @@
-# QuantumStock AI
+# StockSense
 
 A professional dark-theme desktop stock prediction dashboard built with Python, PyQt6, Plotly, Pandas, NumPy, Scikit-Learn, TensorFlow/Keras, and yfinance.
 
